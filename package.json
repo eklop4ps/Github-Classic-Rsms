@@ -2,6 +2,9 @@
   "name": "githubclassicrsms",
   "displayName": "Github Classic Rsms",
   "description": "A combination of the Github Classic and the Rsms themes",
+  "repository": {
+    "url": "https://github.com/eklop4ps/Github-Classic-Rsms"
+  },
   "version": "1.0.0",
   "engines": {
     "vscode": "^1.148.0"
