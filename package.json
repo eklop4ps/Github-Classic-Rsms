@@ -1,0 +1,21 @@
+{
+  "name": "githubclassicrsms",
+  "displayName": "Github Classic Rsms",
+  "description": "A combination of the Github Classic and the Rsms themes",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.148.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Github Dark Classic Rsms",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Github Dark Classic Rsms-color-theme.json"
+      }
+    ]
+  }
+}
